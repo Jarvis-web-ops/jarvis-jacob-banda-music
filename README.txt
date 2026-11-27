@@ -1,2 +1,1 @@
-JJB Music offline-capable PWA.
-To install: deploy this folder to an HTTPS static host, open in Android Chrome, menu > Install app/Add to Home screen. Import songs into app. Audio files are saved in browser IndexedDB on your device. ZIP is app source, not an APK binary.
+Version 2 includes playlist management, shuffle, repeat modes, track favorites, per-track artwork import, lyric editing, three-band equalizer and media-session support where browser/OS allow. Replace existing repo files with these. Database v2 is separate; reimport music. PWA/offline support remains.
